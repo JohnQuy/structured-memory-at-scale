@@ -1,0 +1,47 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53
+  ],
+  "rows": [
+    {
+      "tenantEntities": 5,
+      "flatCatchInvented": 0.92,
+      "flatCatchMisattributed": 0,
+      "flatFalseAlarm": 0,
+      "scopedCatchInvented": 0.98,
+      "scopedCatchMisattributed": 0.97,
+      "scopedFalseAlarm": 0
+    },
+    {
+      "tenantEntities": 50,
+      "flatCatchInvented": 0.49,
+      "flatCatchMisattributed": 0,
+      "flatFalseAlarm": 0,
+      "scopedCatchInvented": 0.98,
+      "scopedCatchMisattributed": 0.98,
+      "scopedFalseAlarm": 0
+    },
+    {
+      "tenantEntities": 500,
+      "flatCatchInvented": 0.23,
+      "flatCatchMisattributed": 0,
+      "flatFalseAlarm": 0,
+      "scopedCatchInvented": 0.97,
+      "scopedCatchMisattributed": 0.97,
+      "scopedFalseAlarm": 0
+    },
+    {
+      "tenantEntities": 5000,
+      "flatCatchInvented": 0.09,
+      "flatCatchMisattributed": 0,
+      "flatFalseAlarm": 0,
+      "scopedCatchInvented": 0.98,
+      "scopedCatchMisattributed": 0.97,
+      "scopedFalseAlarm": 0
+    }
+  ]
+}

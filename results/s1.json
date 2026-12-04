@@ -1,0 +1,123 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53
+  ],
+  "rows": [
+    {
+      "businesses": 50,
+      "system": "Typed graph (3 key hops)",
+      "accuracy": 1,
+      "contextTokens": 21,
+      "retrievalCalls": 4
+    },
+    {
+      "businesses": 50,
+      "system": "Vector RAG, single shot (top-8)",
+      "accuracy": 0,
+      "contextTokens": 160,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 50,
+      "system": "Vector RAG, single shot (top-32)",
+      "accuracy": 0,
+      "contextTokens": 640,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 50,
+      "system": "Iterative agentic RAG (per hop, top-8)",
+      "accuracy": 0.83,
+      "contextTokens": 957,
+      "retrievalCalls": 11.48
+    },
+    {
+      "businesses": 200,
+      "system": "Typed graph (3 key hops)",
+      "accuracy": 1,
+      "contextTokens": 23,
+      "retrievalCalls": 4
+    },
+    {
+      "businesses": 200,
+      "system": "Vector RAG, single shot (top-8)",
+      "accuracy": 0,
+      "contextTokens": 160,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 200,
+      "system": "Vector RAG, single shot (top-32)",
+      "accuracy": 0,
+      "contextTokens": 640,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 200,
+      "system": "Iterative agentic RAG (per hop, top-8)",
+      "accuracy": 0.65,
+      "contextTokens": 1639,
+      "retrievalCalls": 13.39
+    },
+    {
+      "businesses": 1000,
+      "system": "Typed graph (3 key hops)",
+      "accuracy": 1,
+      "contextTokens": 23,
+      "retrievalCalls": 4
+    },
+    {
+      "businesses": 1000,
+      "system": "Vector RAG, single shot (top-8)",
+      "accuracy": 0,
+      "contextTokens": 160,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 1000,
+      "system": "Vector RAG, single shot (top-32)",
+      "accuracy": 0,
+      "contextTokens": 640,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 1000,
+      "system": "Iterative agentic RAG (per hop, top-8)",
+      "accuracy": 0.24,
+      "contextTokens": 2026,
+      "retrievalCalls": 14.57
+    },
+    {
+      "businesses": 3000,
+      "system": "Typed graph (3 key hops)",
+      "accuracy": 1,
+      "contextTokens": 25,
+      "retrievalCalls": 4
+    },
+    {
+      "businesses": 3000,
+      "system": "Vector RAG, single shot (top-8)",
+      "accuracy": 0,
+      "contextTokens": 168,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 3000,
+      "system": "Vector RAG, single shot (top-32)",
+      "accuracy": 0,
+      "contextTokens": 672,
+      "retrievalCalls": 1
+    },
+    {
+      "businesses": 3000,
+      "system": "Iterative agentic RAG (per hop, top-8)",
+      "accuracy": 0,
+      "contextTokens": 1503,
+      "retrievalCalls": 10.65
+    }
+  ]
+}

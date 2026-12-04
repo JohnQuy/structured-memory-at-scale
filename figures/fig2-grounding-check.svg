@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-label="A flat &quot;is this number in our data?&quot; check stops catching made-up figures" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="820" height="420" fill="#fcfcfb"/>
+<text x="56" y="22" font-size="15" font-weight="600" fill="#0b0b0b">A flat &quot;is this number in our data?&quot; check stops catching made-up figures</text>
+<text x="56" y="42" font-size="12" fill="#52514e">Agent reports with one invented or misattributed figure. Neither check rejected any clean report.</text>
+<line x1="56" x2="570" y1="368" y2="368" stroke="#b9b8b2" stroke-width="1"/>
+<text x="48" y="372" font-size="11" fill="#52514e" text-anchor="end">0</text>
+<line x1="56" x2="570" y1="292" y2="292" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="296" font-size="11" fill="#52514e" text-anchor="end">25</text>
+<line x1="56" x2="570" y1="216" y2="216" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="220" font-size="11" fill="#52514e" text-anchor="end">50</text>
+<line x1="56" x2="570" y1="140" y2="140" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="144" font-size="11" fill="#52514e" text-anchor="end">75</text>
+<line x1="56" x2="570" y1="64" y2="64" stroke="#e7e6e1" stroke-width="1"/>
+<text x="48" y="68" font-size="11" fill="#52514e" text-anchor="end">100</text>
+<text x="56" y="386" font-size="11" fill="#52514e" text-anchor="middle">5</text>
+<text x="227.33333333333331" y="386" font-size="11" fill="#52514e" text-anchor="middle">50</text>
+<text x="398.6666666666666" y="386" font-size="11" fill="#52514e" text-anchor="middle">500</text>
+<text x="570" y="386" font-size="11" fill="#52514e" text-anchor="middle">5,000</text>
+<text x="313" y="408" font-size="12" fill="#52514e" text-anchor="middle">Entities in the tenant (log scale)</text>
+<text transform="translate(16 216) rotate(-90)" font-size="12" fill="#52514e" text-anchor="middle">Bad reports caught (%)</text>
+<path d="M56.0,70.1 L227.3,70.1 L398.7,73.1 L570.0,70.1" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56.0,88.3 L227.3,219.0 L398.7,298.1 L570.0,340.6" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56.0,368.0 L227.3,368.0 L398.7,368.0 L570.0,368.0" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="570" cy="70.07999999999998" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="74.07999999999998" font-size="12" fill="#0b0b0b">Evidence scoped to cited entities</text>
+<text x="580" y="88.07999999999998" font-size="11" fill="#52514e">invented figures (misattributed: same)</text>
+<circle cx="570" cy="340.64" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="316" font-size="12" fill="#0b0b0b">Flat tenant-wide bag</text>
+<text x="580" y="330" font-size="11" fill="#52514e">invented figures</text>
+<circle cx="570" cy="368" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<text x="580" y="350" font-size="12" fill="#0b0b0b">Flat tenant-wide bag</text>
+<text x="580" y="364" font-size="11" fill="#52514e">misattributed figures (never caught)</text>
+</svg>

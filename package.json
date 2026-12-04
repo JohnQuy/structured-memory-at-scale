@@ -1,0 +1,18 @@
+{
+  "name": "structured-memory-at-scale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simulation study: where similarity search breaks as an agent tenant grows (cross-system joins, evidence grounding) and typed graph memory does not",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "figures": "tsx src/figures.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "license": "Apache-2.0"
+}
